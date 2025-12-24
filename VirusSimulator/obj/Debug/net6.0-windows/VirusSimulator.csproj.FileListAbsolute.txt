@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\bin\Debug\net6.0-windows\VirusSimulator.exe
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\bin\Debug\net6.0-windows\VirusSimulator.deps.json
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\bin\Debug\net6.0-windows\VirusSimulator.runtimeconfig.json
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\bin\Debug\net6.0-windows\VirusSimulator.dll
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\bin\Debug\net6.0-windows\VirusSimulator.pdb
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\obj\Debug\net6.0-windows\VirusSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\obj\Debug\net6.0-windows\VirusSimulator.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\obj\Debug\net6.0-windows\VirusSimulator.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\obj\Debug\net6.0-windows\VirusSimulator.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\obj\Debug\net6.0-windows\VirusSimulator.dll
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\obj\Debug\net6.0-windows\refint\VirusSimulator.dll
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\obj\Debug\net6.0-windows\VirusSimulator.pdb
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\obj\Debug\net6.0-windows\VirusSimulator.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\VirüsAntivirüs\VirusSimulator\obj\Debug\net6.0-windows\ref\VirusSimulator.dll
